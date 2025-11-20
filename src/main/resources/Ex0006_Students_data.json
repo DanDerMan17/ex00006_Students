@@ -1,0 +1,115 @@
+{
+  "STUDENTS" : [ {
+    "id" : 1,
+    "initialLetter" : "e",
+    "localDate" : "2024/06/18",
+    "localDateTime" : "2024-06-18 15:18:38",
+    "name1" : "Ethan Hunt",
+    "yearOfBirth1" : 1996
+  }, {
+    "id" : 2,
+    "initialLetter" : "j",
+    "localDate" : "2024/06/18",
+    "localDateTime" : "2024-06-18 15:18:38",
+    "name1" : "James Bond",
+    "yearOfBirth1" : 1954
+  }, {
+    "id" : 3,
+    "initialLetter" : "s",
+    "localDate" : "2024/06/18",
+    "localDateTime" : "2024-06-18 15:18:38",
+    "name1" : "Sherlock Holmes",
+    "yearOfBirth1" : 1939
+  }, {
+    "id" : 4,
+    "initialLetter" : "h",
+    "localDate" : "2024/06/18",
+    "localDateTime" : "2024-06-18 15:18:38",
+    "name1" : "Han Solo",
+    "yearOfBirth1" : 1977
+  }, {
+    "id" : 5,
+    "initialLetter" : "c",
+    "localDate" : "2024/06/18",
+    "localDateTime" : "2024-06-18 15:18:38",
+    "name1" : "Chewbacca",
+    "yearOfBirth1" : 1977
+  }, {
+    "id" : 6,
+    "initialLetter" : "c",
+    "localDate" : "2024/06/18",
+    "localDateTime" : "2024-06-18 15:18:38",
+    "name1" : "Cassian Andor",
+    "yearOfBirth1" : 2016
+  }, {
+    "id" : 7,
+    "initialLetter" : "d",
+    "localDate" : "2024/06/18",
+    "localDateTime" : "2024-06-18 15:18:38",
+    "name1" : "Din Djarin (der Mandalorianer)",
+    "yearOfBirth1" : 2019
+  }, {
+    "id" : 8,
+    "initialLetter" : "l",
+    "localDate" : "2024/06/18",
+    "localDateTime" : "2024-06-18 15:18:38",
+    "name1" : "Luke Skywalker",
+    "yearOfBirth1" : 1977
+  }, {
+    "id" : 9,
+    "initialLetter" : "l",
+    "localDate" : "2024/06/18",
+    "localDateTime" : "2024-06-18 15:18:38",
+    "name1" : "Leia Organa",
+    "yearOfBirth1" : 1977
+  }, {
+    "id" : 10,
+    "initialLetter" : "q",
+    "localDate" : "2024/06/18",
+    "localDateTime" : "2024-06-18 15:18:38",
+    "name1" : "Qui-Gon Jinn",
+    "yearOfBirth1" : 1999
+  }, {
+    "id" : 11,
+    "initialLetter" : "c",
+    "localDate" : "2024/06/18",
+    "localDateTime" : "2024-06-18 15:18:38",
+    "name1" : "Captain Jack Sparrow",
+    "yearOfBirth1" : 2003
+  }, {
+    "id" : 12,
+    "initialLetter" : "w",
+    "localDate" : "2024/06/18",
+    "localDateTime" : "2024-06-18 15:18:38",
+    "name1" : "William Turner",
+    "yearOfBirth1" : 2003
+  }, {
+    "id" : 13,
+    "initialLetter" : "e",
+    "localDate" : "2024/06/18",
+    "localDateTime" : "2024-06-18 15:18:38",
+    "name1" : "Elizabeth Swann",
+    "yearOfBirth1" : 2003
+  }, {
+    "id" : 14,
+    "initialLetter" : "f",
+    "localDate" : "2024/06/18",
+    "localDateTime" : "2024-06-18 15:18:38",
+    "name1" : "Frodo Beutlin",
+    "yearOfBirth1" : 2001
+  }, {
+    "id" : 15,
+    "initialLetter" : "g",
+    "localDate" : "2024/06/18",
+    "localDateTime" : "2024-06-18 15:18:38",
+    "name1" : "Gandalf",
+    "yearOfBirth1" : 2001
+  }, {
+    "id" : 16,
+    "initialLetter" : "l",
+    "localDate" : "2024/06/18",
+    "localDateTime" : "2024-06-18 15:18:38",
+    "name1" : "Legolas",
+    "yearOfBirth1" : 2001
+  } ]
+}
